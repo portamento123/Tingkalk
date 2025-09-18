@@ -1,0 +1,13 @@
+for _, player in pairs(game:GetService("Players"):GetPlayers()) do
+	player.CharacterAdded:Connect(function(character)
+		local head = character:WaitForChild("Head")
+		head.Size = head.Size * 15
+	end)
+end
+
+game:GetService("Players").PlayerAdded:Connect(function(player)
+	player.CharacterAdded:Connect(function(character)
+		local head = character:WaitForChild("Head")
+		head.Size = head.Size * 15
+	end)
+end)
